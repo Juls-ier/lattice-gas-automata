@@ -58,10 +58,13 @@ Empty cells show the background colour, walls are light grey. The whole grid is 
 
 ## Results
 
-| Initial state | Transitional state | Final state |
+
 <img width="558" height="558" alt="image" src="https://github.com/user-attachments/assets/e82d87b9-d992-4460-84a3-684708981381" />
-<img width="558" height="558" alt="image" src="https://github.com/user-attachments/assets/5aa76c35-55ea-4630-b910-18bb61958951" />
+
+<img width="558" height="561" alt="image" src="https://github.com/user-attachments/assets/10066291-2245-408f-ae85-4add44e8ed79" />
+
 <img width="556" height="557" alt="image" src="https://github.com/user-attachments/assets/c4246743-7e61-43c0-a9a9-d3c12e9bce72" />
+
 <img width="560" height="555" alt="image" src="https://github.com/user-attachments/assets/859c162f-db0a-4365-986e-4a82437e0a17" />
 
 Gas flows through the opening into the empty chamber, forms a jet, and finally spreads over the whole area. Since the left chamber is about one third of the fluid area, the final density is about one third of the initial one, with local random fluctuations (statistical equilibrium).
